@@ -1,5 +1,6 @@
 import { KeyRound } from 'lucide-react'
 import { useState } from 'react'
+import Snowfall from 'react-snowfall'
 import { Button } from '@/components/ui/button'
 import { CalendarGrid } from './components/CalendarGrid'
 import { DayDetail } from './components/DayDetail'
@@ -16,7 +17,14 @@ function App() {
   const openDayEntry = data.days.find((d) => d.day === openDay) ?? null
 
   return (
-    <main className="relative flex h-svh flex-col items-center justify-center overflow-hidden bg-stone-50 px-3 py-3 text-stone-800">
+    <main
+      className="relative flex h-svh flex-col items-center justify-center overflow-hidden bg-cover bg-center px-3 py-3 text-stone-800"
+      style={{
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)), url(${import.meta.env.BASE_URL}images/background.jpg)`,
+      }}
+    >
+      <Snowfall className="pointer-events-none absolute inset-0" />
+
       <Button
         variant="ghost"
         size="icon-sm"
@@ -27,8 +35,8 @@ function App() {
         <KeyRound className={canSave ? 'text-emerald-600' : 'text-muted-foreground'} />
       </Button>
 
-      <div className="w-full max-w-sm">
-        <h1 className="mb-4 text-center text-lg font-medium">Teestübchen</h1>
+      <div className="w-full max-w-xl">
+        <h1 className="mb-4 text-center text-lg font-heading-logo font-bold text-white">teestübchen</h1>
 
         <CalendarGrid days={data.days} saveStatus={saveStatus} onOpenDay={setOpenDay} />
       </div>

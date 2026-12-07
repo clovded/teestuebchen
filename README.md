@@ -1,8 +1,8 @@
 # Teestübchen
 
-Tee-Adventskalender-Website: 24 Türchen zum Bewerten, ab dem 24.12. schaltet sich das „Tee Wrapped 2026" frei.
+An advent calendar for rating all 24 teas from the tea advent calendar.
 
-## Entwicklung
+## Develop
 
 ```bash
 npm install
@@ -17,7 +17,7 @@ npm run build
 
 Deploy läuft automatisch über GitHub Actions bei jedem Push auf `main` (siehe `.github/workflows/deploy.yml`).
 
-## Einrichtung (einmalig)
+## Setup
 
 ### 1. GitHub Pages aktivieren
 
