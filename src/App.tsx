@@ -37,6 +37,7 @@ function App() {
         <DayDetail
           day={openDayEntry.day}
           teaName={openDayEntry.teaName}
+          ingredients={openDayEntry.ingredients}
           initialReview={openDayEntry.review}
           canSave={canSave}
           onRequestToken={() => {

@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Label } from '@/components/ui/label'
@@ -11,6 +12,7 @@ import { YesNoToggle } from './YesNoToggle'
 interface DayDetailProps {
   day: number
   teaName: string
+  ingredients: string[]
   initialReview: Review | null
   canSave: boolean
   onRequestToken: () => void
@@ -21,6 +23,7 @@ interface DayDetailProps {
 export function DayDetail({
   day,
   teaName,
+  ingredients,
   initialReview,
   canSave,
   onRequestToken,
@@ -42,6 +45,14 @@ export function DayDetail({
             Türchen {day} · {teaName}
           </DialogTitle>
         </DialogHeader>
+
+        <div className="flex flex-wrap gap-1.5">
+          {ingredients.map((ingredient) => (
+            <Badge key={ingredient} variant="secondary">
+              {ingredient}
+            </Badge>
+          ))}
+        </div>
 
         <div className="space-y-4">
           <div className="space-y-1.5">
