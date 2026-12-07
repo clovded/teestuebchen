@@ -23,7 +23,7 @@ function App() {
         backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)), url(${import.meta.env.BASE_URL}images/background.jpg)`,
       }}
     >
-      <Snowfall className="pointer-events-none absolute inset-0" />
+      <Snowfall style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }} />
 
       <Button
         variant="ghost"
