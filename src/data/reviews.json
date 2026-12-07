@@ -1,0 +1,369 @@
+{
+  "meta": {
+    "year": 2026,
+    "updatedAt": "2026-12-07T11:05:26.724Z"
+  },
+  "days": [
+    {
+      "day": 1,
+      "teaName": "Wintertee Pumpkin Spice¹",
+      "ingredients": [
+        "kürbis",
+        "süßholz",
+        "zimt",
+        "karotten",
+        "ingwer",
+        "fenchel",
+        "kardamom",
+        "geröstete zichorie",
+        "anis",
+        "rote bete",
+        "schwarzer pfeffer",
+        "gewürznelken",
+        "orangenschalen",
+        "vanille"
+      ],
+      "review": null
+    },
+    {
+      "day": 2,
+      "teaName": "Dein Bauchgefühl",
+      "ingredients": [
+        "fenchel",
+        "kamille",
+        "zitronengras",
+        "ingwer",
+        "löwenzahnkraut",
+        "löwenzahnwurzel"
+      ],
+      "review": null
+    },
+    {
+      "day": 3,
+      "teaName": "Kamille & Honigbusch",
+      "ingredients": [
+        "kamille",
+        "honigbusch",
+        "zimt",
+        "pfefferminze",
+        "zitronenmelisse"
+      ],
+      "review": null
+    },
+    {
+      "day": 4,
+      "teaName": "Winter Ingwer¹",
+      "ingredients": [
+        "zitronengras",
+        "ingwer",
+        "pfefferminze",
+        "süßholz",
+        "orangenschalen",
+        "schwarzer pfeffer"
+      ],
+      "review": null
+    },
+    {
+      "day": 5,
+      "teaName": "Freudenbringer Tee",
+      "ingredients": [
+        "mate",
+        "zitronengras",
+        "hagebutte",
+        "apfel",
+        "brennnesselblätter",
+        "zitronenverbene",
+        "steviablätter"
+      ],
+      "review": null
+    },
+    {
+      "day": 6,
+      "teaName": "Roter Winterpunsch",
+      "ingredients": [
+        "wildapfel",
+        "hibiskus",
+        "ingwer",
+        "zimt",
+        "süße brombeerblätter",
+        "gewürznelken",
+        "hagebuttenschalen",
+        "kardamomschote"
+      ],
+      "review": null
+    },
+    {
+      "day": 7,
+      "teaName": "Fenchel Anis Kümmel Tee",
+      "ingredients": [
+        "fenchelsamen",
+        "anissamen",
+        "kümmel"
+      ],
+      "review": null
+    },
+    {
+      "day": 8,
+      "teaName": "Weißer Tee",
+      "ingredients": [
+        "weißer tee"
+      ],
+      "review": null
+    },
+    {
+      "day": 9,
+      "teaName": "Lebkuchen Tee¹",
+      "ingredients": [
+        "kakaoschalen",
+        "süßholz",
+        "ingwer",
+        "anis",
+        "zimt",
+        "kardamom",
+        "gewürznelken",
+        "sternanis"
+      ],
+      "review": null
+    },
+    {
+      "day": 10,
+      "teaName": "Rooibos-Vanille Tee",
+      "ingredients": [
+        "rooibos",
+        "vanilleschote gemahlen"
+      ],
+      "review": null
+    },
+    {
+      "day": 11,
+      "teaName": "Wintertee",
+      "ingredients": [
+        "hibiskusblüten",
+        "apfelstücke",
+        "johannisbrotstücke",
+        "zimt",
+        "fenchel süß",
+        "orangenschale",
+        "anissamen",
+        "süßholz",
+        "rote-bete-stücke",
+        "gewürznelke",
+        "steviablätter",
+        "orangenöl",
+        "zimtrindenöl"
+      ],
+      "review": null
+    },
+    {
+      "day": 12,
+      "teaName": "Bergkräuter Tee",
+      "ingredients": [
+        "grünhafer",
+        "melisse",
+        "pfefferminze",
+        "holunderblüten",
+        "orangenblütenblätter",
+        "schafgarbe",
+        "apfelminze",
+        "brombeerblätter",
+        "löwenzahnblätter",
+        "lindenblüten",
+        "spitzwegerich"
+      ],
+      "review": null
+    },
+    {
+      "day": 13,
+      "teaName": "Grüner Tee Ingwer & Zitrone",
+      "ingredients": [
+        "grüner tee",
+        "ingwerstücke",
+        "süßholz",
+        "spearminze",
+        "zitronenschale",
+        "zitronengras",
+        "zitronenmyrte"
+      ],
+      "review": null
+    },
+    {
+      "day": 14,
+      "teaName": "Gewürztee Kakaoschale mit Vanille",
+      "ingredients": [
+        "kakaoschalen",
+        "zitronengras",
+        "zimt",
+        "geröstete zichorie",
+        "süßholz",
+        "pfefferminze",
+        "ingwer",
+        "gewürznelken",
+        "schwarzer pfeffer",
+        "kardamom",
+        "vanillepulver"
+      ],
+      "review": null
+    },
+    {
+      "day": 15,
+      "teaName": "Lavendel Verbenen Tee",
+      "ingredients": [
+        "zitronenverbene",
+        "hagebuttenschalen",
+        "spearminze",
+        "lavendel",
+        "anis",
+        "zitronenschale",
+        "rosenblütenblätter"
+      ],
+      "review": null
+    },
+    {
+      "day": 16,
+      "teaName": "Winterapfel Tee",
+      "ingredients": [
+        "wildapfel",
+        "hagebuttenschalen",
+        "hibiskusblüten",
+        "zimt",
+        "zichorie geröstet",
+        "süße brombeerblätter",
+        "steviablätter"
+      ],
+      "review": null
+    },
+    {
+      "day": 17,
+      "teaName": "Melisse & Zitronengras",
+      "ingredients": [
+        "zitronenmelisse",
+        "zitronenverbene",
+        "zitronengras",
+        "salbei",
+        "süßholz",
+        "brombeerblätter",
+        "holunderblüten",
+        "orangenschalen"
+      ],
+      "review": null
+    },
+    {
+      "day": 18,
+      "teaName": "Zimt & Orange",
+      "ingredients": [
+        "hibiskusblüten",
+        "zimt",
+        "apfel",
+        "süße brombeerblätter",
+        "geröstete zichorie",
+        "gewürznelken",
+        "orangenöl",
+        "orangenschalen",
+        "zimtblätteröl"
+      ],
+      "review": null
+    },
+    {
+      "day": 19,
+      "teaName": "Deine Gelassenheit",
+      "ingredients": [
+        "zitronengras",
+        "apfel",
+        "kamille",
+        "fenchel",
+        "rooibos",
+        "melisse",
+        "passionsblumenkraut",
+        "süße brombeerblätter"
+      ],
+      "review": null
+    },
+    {
+      "day": 20,
+      "teaName": "Hibiskusblüte & Wacholderbeere¹",
+      "ingredients": [
+        "hibiskusblüten",
+        "süßholz",
+        "fenchel",
+        "zitronengras",
+        "zitronenschale",
+        "ingwer",
+        "zimt",
+        "wacholderbeeren",
+        "kardamom",
+        "gewürznelken",
+        "pfeffer"
+      ],
+      "review": null
+    },
+    {
+      "day": 21,
+      "teaName": "Halsliebe",
+      "ingredients": [
+        "zitronengras",
+        "pfefferminze",
+        "apfel",
+        "orangenschalen",
+        "salbei",
+        "spitzwegerichblätter",
+        "zimt",
+        "ingwer",
+        "orangenöl",
+        "gewürznelke",
+        "eibischwurzel",
+        "kardamom"
+      ],
+      "review": null
+    },
+    {
+      "day": 22,
+      "teaName": "Kurkuma Chai¹",
+      "ingredients": [
+        "kurkuma",
+        "zimt",
+        "süßholz",
+        "ingwer",
+        "kardamom",
+        "schwarzer pfeffer",
+        "wildapfel",
+        "fenchel",
+        "muskatnuss",
+        "kakaoschalen",
+        "gewürznelken"
+      ],
+      "review": null
+    },
+    {
+      "day": 23,
+      "teaName": "Ruhige Stunde¹",
+      "ingredients": [
+        "kamille",
+        "zitronengras",
+        "zitronenmelisse",
+        "salbeiblätter",
+        "orangenschalen",
+        "süßholz",
+        "hagebuttenschalen",
+        "fenchel",
+        "thymian"
+      ],
+      "review": null
+    },
+    {
+      "day": 24,
+      "teaName": "Weißer Winterpunsch",
+      "ingredients": [
+        "wildapfel",
+        "zimt",
+        "hibiskusblüten",
+        "ingwer",
+        "süße brombeerblätter",
+        "gewürznelken",
+        "geröstete zichorie",
+        "kardamom",
+        "orangenschalen"
+      ],
+      "review": null
+    }
+  ]
+}
