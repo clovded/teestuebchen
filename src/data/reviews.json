@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-07T11:05:26.724Z"
+    "updatedAt": "2026-12-07T11:49:32.916Z"
   },
   "days": [
     {
@@ -23,7 +23,15 @@
         "orangenschalen",
         "vanille"
       ],
-      "review": null
+      "review": {
+        "taste": 3,
+        "scent": 5,
+        "christmasFeeling": true,
+        "wouldBuyAgain": true,
+        "accurateName": true,
+        "comment": "Ich will einen pumpkin spice latte mit cow milk trinken während ich meinen taylor Swift fan acc manage",
+        "updatedAt": "2026-12-07T11:49:32.214Z"
+      }
     },
     {
       "day": 2,
