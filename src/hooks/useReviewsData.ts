@@ -31,7 +31,7 @@ async function writeDayReview(token: string, day: number, review: Review, retry 
     days: remote.days.map((d) => (d.day === day ? { ...d, review } : d)),
   }
   try {
-    await writeReviewsData(token, nextData, sha, `Tag ${day}: ${dayEntry?.teaName ?? ''} bewertet`)
+    await writeReviewsData(token, nextData, sha, `day ${day}: ${dayEntry?.teaName ?? ''} rated`)
   } catch (error) {
     if (retry && error instanceof GithubApiError && error.status === 409) {
       await writeDayReview(token, day, review, false)

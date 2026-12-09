@@ -18,9 +18,11 @@ function App() {
 
   return (
     <main
-      className="relative flex h-svh flex-col items-center justify-center overflow-hidden bg-cover bg-center px-3 py-3 text-stone-800"
+      className="relative flex h-svh flex-col items-center justify-center overflow-hidden bg-repeat px-3 py-3 text-stone-800"
+      // texture.png: https://transparenttextures.com/ (green-dust-and-scratches pattern)
       style={{
-        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)), url(${import.meta.env.BASE_URL}images/background.jpg)`,
+        backgroundColor: '#6c8cb6',
+        backgroundImage: `url(${import.meta.env.BASE_URL}images/texture.png)`,
       }}
     >
       <Snowfall style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }} />
