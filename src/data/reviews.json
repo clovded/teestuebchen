@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-09T15:51:24.487Z"
+    "updatedAt": "2026-12-09T23:10:32.834Z"
   },
   "days": [
     {
@@ -64,7 +64,15 @@
         "pfefferminze",
         "zitronenmelisse"
       ],
-      "review": null
+      "review": {
+        "taste": 4,
+        "scent": 4,
+        "christmasFeeling": false,
+        "wouldBuyAgain": true,
+        "accurateName": true,
+        "comment": "Wie gestern nur gut. Honigbusch ehrlich neue Entdeckung, like wdym es schmeckt nach Honig ohne das welcher drin ist. Crazy. Kommt sehr krass wenn man dem sugarcane beim wachsen zu guckt ",
+        "updatedAt": "2026-12-09T23:10:32.567Z"
+      }
     },
     {
       "day": 4,
