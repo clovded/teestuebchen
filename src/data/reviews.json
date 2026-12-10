@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-07T11:49:32.916Z"
+    "updatedAt": "2026-12-09T23:10:32.834Z"
   },
   "days": [
     {
@@ -44,7 +44,15 @@
         "löwenzahnkraut",
         "löwenzahnwurzel"
       ],
-      "review": null
+      "review": {
+        "taste": 3,
+        "scent": 2,
+        "christmasFeeling": false,
+        "wouldBuyAgain": false,
+        "accurateName": true,
+        "comment": "Mein Bauchgefühl, das ich diesen Tee mid finden werde, hat sich bestätigt. +bonuspunkt weil ich deswegen mit einer Kollegin über zitronengras geredet hab ",
+        "updatedAt": "2026-12-09T08:51:51.695Z"
+      }
     },
     {
       "day": 3,
@@ -56,7 +64,15 @@
         "pfefferminze",
         "zitronenmelisse"
       ],
-      "review": null
+      "review": {
+        "taste": 4,
+        "scent": 4,
+        "christmasFeeling": false,
+        "wouldBuyAgain": true,
+        "accurateName": true,
+        "comment": "Wie gestern nur gut. Honigbusch ehrlich neue Entdeckung, like wdym es schmeckt nach Honig ohne das welcher drin ist. Crazy. Kommt sehr krass wenn man dem sugarcane beim wachsen zu guckt ",
+        "updatedAt": "2026-12-09T23:10:32.567Z"
+      }
     },
     {
       "day": 4,
