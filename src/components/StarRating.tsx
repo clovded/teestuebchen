@@ -20,7 +20,7 @@ export function StarRating({ label, value, onChange }: StarRatingProps) {
             disabled={!onChange}
             onClick={() => onChange?.(star)}
             aria-label={`${star} Stern${star > 1 ? 'e' : ''}`}
-            className={star <= value ? 'text-amber-500' : 'text-stone-300'}
+            className={star <= value ? 'text-amber-500' : 'text-muted-foreground'}
           >
             ★
           </button>

@@ -11,7 +11,7 @@ interface CalendarGridProps {
 
 export function CalendarGrid({ days, saveStatus, onOpenDay }: CalendarGridProps) {
   return (
-    <div className="grid grid-cols-4 gap-1.5">
+    <div className="gap-1.5 grid grid-cols-4">
       {days.map((day) => (
         <DoorTile
           key={day.day}

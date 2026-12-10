@@ -11,7 +11,7 @@ interface YesNoToggleProps {
 export function YesNoToggle({ label, value, onChange }: YesNoToggleProps) {
   const id = useId()
   return (
-    <div className="flex items-center justify-between gap-3">
+    <div className="flex justify-between items-center gap-3">
       <Label htmlFor={id}>{label}</Label>
       <Switch id={id} checked={value} onCheckedChange={onChange} />
     </div>

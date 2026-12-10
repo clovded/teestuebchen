@@ -18,10 +18,9 @@ function App() {
 
   return (
     <main
-      className="relative flex h-svh flex-col items-center justify-center overflow-hidden bg-repeat px-3 py-3 text-stone-800"
+      className="relative flex h-svh flex-col items-center justify-center overflow-hidden bg-primary bg-repeat px-3 py-3 text-foreground"
       // texture.png: https://transparenttextures.com/ (green-dust-and-scratches pattern)
       style={{
-        backgroundColor: '#6c8cb6',
         backgroundImage: `url(${import.meta.env.BASE_URL}images/texture.png)`,
       }}
     >
@@ -38,7 +37,7 @@ function App() {
       </Button>
 
       <div className="w-full max-w-xl">
-        <h1 className="mb-4 text-center text-lg font-heading-logo font-bold text-white">teestübchen</h1>
+        <h1 className="mb-4 text-center text-lg font-heading-logo font-bold text-primary-foreground">teestübchen</h1>
 
         <CalendarGrid days={data.days} saveStatus={saveStatus} onOpenDay={setOpenDay} />
       </div>
