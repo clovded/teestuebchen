@@ -30,11 +30,11 @@ export function DayDetail({
   onSave,
   onClose,
 }: DayDetailProps) {
-  const [review, setReview] = useState<Review>(initialReview ?? emptyReview())
+  const [draft, setDraft] = useState<Review>(initialReview ?? emptyReview())
   const commentId = useId()
 
   function handleSave() {
-    onSave({ ...review, updatedAt: new Date().toISOString() })
+    onSave({ ...draft, updatedAt: new Date().toISOString() })
   }
 
   return (
@@ -57,29 +57,29 @@ export function DayDetail({
         <div className="space-y-4">
           <div className="space-y-1.5">
             <Label>Geschmack</Label>
-            <StarRating label="Geschmack" value={review.taste} onChange={(taste) => setReview({ ...review, taste })} />
+            <StarRating label="Geschmack" value={draft.taste} onChange={(taste) => setDraft({ ...draft, taste })} />
           </div>
 
           <div className="space-y-1.5">
             <Label>Duft</Label>
-            <StarRating label="Duft" value={review.scent} onChange={(scent) => setReview({ ...review, scent })} />
+            <StarRating label="Duft" value={draft.scent} onChange={(scent) => setDraft({ ...draft, scent })} />
           </div>
 
           <div className="space-y-2">
             <YesNoToggle
               label="Fühlst du die Weihnachtsstimmung?"
-              value={review.christmasFeeling}
-              onChange={(christmasFeeling) => setReview({ ...review, christmasFeeling })}
+              value={draft.christmasFeeling}
+              onChange={(christmasFeeling) => setDraft({ ...draft, christmasFeeling })}
             />
             <YesNoToggle
               label="Würdest du die Sorte nochmal kaufen?"
-              value={review.wouldBuyAgain}
-              onChange={(wouldBuyAgain) => setReview({ ...review, wouldBuyAgain })}
+              value={draft.wouldBuyAgain}
+              onChange={(wouldBuyAgain) => setDraft({ ...draft, wouldBuyAgain })}
             />
             <YesNoToggle
               label="Findest du den Teenamen akkurat?"
-              value={review.accurateName}
-              onChange={(accurateName) => setReview({ ...review, accurateName })}
+              value={draft.accurateName}
+              onChange={(accurateName) => setDraft({ ...draft, accurateName })}
             />
           </div>
 
@@ -87,8 +87,8 @@ export function DayDetail({
             <Label htmlFor={commentId}>Kommentar (optional)</Label>
             <Textarea
               id={commentId}
-              value={review.comment}
-              onChange={(e) => setReview({ ...review, comment: e.target.value })}
+              value={draft.comment}
+              onChange={(e) => setDraft({ ...draft, comment: e.target.value })}
             />
           </div>
         </div>

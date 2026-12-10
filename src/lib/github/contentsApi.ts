@@ -5,7 +5,7 @@ import { GithubApiError } from './GithubApiError'
 
 const CONTENTS_URL = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${REVIEWS_DATA_PATH}`
 
-interface FetchedReviewsData {
+interface RepoReviewsData {
   data: ReviewsData
   sha: string
 }
@@ -14,19 +14,19 @@ function authHeaders(token: string | null): HeadersInit {
   return token ? { Authorization: `Bearer ${token}` } : {}
 }
 
-export async function fetchReviewsData(token: string | null): Promise<FetchedReviewsData> {
+export async function fetchFromRepo(token: string | null): Promise<RepoReviewsData> {
   const response = await fetch(`${CONTENTS_URL}?ref=${GITHUB_BRANCH}`, {
     headers: { Accept: 'application/vnd.github+json', ...authHeaders(token) },
   })
   if (!response.ok) {
-    throw new GithubApiError('GitHub-Daten konnten nicht geladen werden', response.status)
+    throw new GithubApiError('Failed to load data from GitHub', response.status)
   }
   const json: { content: string; sha: string } = await response.json()
   const data = JSON.parse(decodeBase64Utf8(json.content)) as ReviewsData
   return { data, sha: json.sha }
 }
 
-export async function writeReviewsData(
+export async function writeToRepo(
   token: string,
   data: ReviewsData,
   sha: string,
@@ -47,6 +47,6 @@ export async function writeReviewsData(
     }),
   })
   if (!response.ok) {
-    throw new GithubApiError('Speichern fehlgeschlagen', response.status)
+    throw new GithubApiError('Failed to save', response.status)
   }
 }
