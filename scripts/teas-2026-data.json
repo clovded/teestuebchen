@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Wintertee Pumpkin Spice",
+    "image": "teas/2026-dm/1-wintertee-pumpkin-spice.png",
+    "ingredientsRaw": "18 % Kürbis, 13 % Süßholz, Zimt, Karotten, 10 % Ingwer, Fenchel, Kardamom, geröstete Zichorie, Anis, Rote Bete, schwarzer Pfeffer, Gewürznelken, 1 % Orangenschalen, Vanille"
+  },
+  {
+    "name": "Dein Bauchgefühl",
+    "image": "teas/2026-dm/2-dein-bauchgefuehl.png",
+    "ingredientsRaw": "30 % Fenchel, 30 % Kamille, 23 % Zitronengras, 15 % Ingwer, 1 % Löwenzahnkraut, 1 % Löwenzahnwurzel"
+  },
+  {
+    "name": "Kamille & Honigbusch",
+    "image": "teas/2026-dm/3-kamille-und-honigbusch.png",
+    "ingredientsRaw": "30 % Kamille, 20 % Honigbusch, Zimt, Pfefferminze, Zitronenmelisse"
+  },
+  {
+    "name": "Winter Ingwer",
+    "image": "teas/2026-dm/4-winter-ingwer.png",
+    "ingredientsRaw": "Zitronengras, 21 % Ingwer, Pfefferminze, 15 % Süßholz, 4 % Orangenschalen, schwarzer Pfeffer"
+  },
+  {
+    "name": "Freudenbringer Tee",
+    "image": "teas/2026-dm/5-freudenbringer-tee.png",
+    "ingredientsRaw": "28 % Mate, 22 % Zitronengras, Hagebutte, Apfel, Brennnesselblätter, Zitronenverbene, Steviablätter"
+  },
+  {
+    "name": "Roter Winterpunsch",
+    "image": "teas/2026-dm/6-roter-winterpunsch.png",
+    "ingredientsRaw": "Wildapfel, Hibiskus, Ingwer, Zimt, süße Brombeerblätter, Gewürznelken, Hagebuttenschalen, Kardamomschote"
+  },
+  {
+    "name": "Fenchel Anis Kümmel Tee",
+    "image": "teas/2026-dm/7-fenchel-anis-kuemmel-tee.png",
+    "ingredientsRaw": "50 % Fenchelsamen, 25 % Anissamen, 25 % Kümmel"
+  },
+  {
+    "name": "Weißer Tee",
+    "image": "teas/2026-dm/8-weisser-tee.png",
+    "ingredientsRaw": "Weißer Tee"
+  },
+  {
+    "name": "Lebkuchen Tee",
+    "image": "teas/2026-dm/9-lebkuchen-tee.png",
+    "ingredientsRaw": "42 % Kakaoschalen, 15 % Süßholz, Ingwer, Anis, 10 % Zimt, 5 % Kardamom, 2 % Gewürznelken, 1 % Sternanis"
+  },
+  {
+    "name": "Rooibos-Vanille Tee",
+    "image": "teas/2026-dm/10-rooibos-vanille-tee.png",
+    "ingredientsRaw": "95 % Rooibos, 5 % Vanilleschote gemahlen"
+  },
+  {
+    "name": "Wintertee",
+    "image": "teas/2026-dm/11-wintertee.png",
+    "ingredientsRaw": "21 % Hibiskusblüten, 16 % Apfelstücke, Johannisbrotstücke, 13 % Zimt, Fenchel süß, 5 % Orangenschale, 4 % Anissamen, Süßholz, Rote-Bete-Stücke, 1,7 % Gewürznelke, Steviablätter, 0,5 % Orangenöl, 0,1 % Zimtrindenöl"
+  },
+  {
+    "name": "Bergkräuter Tee",
+    "image": "teas/2026-dm/12-bergkraeuter-tee.png",
+    "ingredientsRaw": "27 % Grünhafer, 18 % Melisse, 12 % Pfefferminze, 12 % Holunderblüten, 7 % Orangenblütenblätter, Schafgarbe, Apfelminze, Brombeerblätter, Löwenzahnblätter, Lindenblüten, Spitzwegerich"
+  },
+  {
+    "name": "Grüner Tee Ingwer & Zitrone",
+    "image": "teas/2026-dm/13-gruener-tee-ingwer-und-zitrone.png",
+    "ingredientsRaw": "55 % Grüner Tee, 18 % Ingwerstücke, 10 % Süßholz, Spearminze, 4 % Zitronenschale, Zitronengras, 2 % Zitronenmyrte"
+  },
+  {
+    "name": "Gewürztee Kakaoschale mit Vanille",
+    "image": "teas/2026-dm/14-gewuerztee-kakaoschale-mit-vanille.png",
+    "ingredientsRaw": "45 % Kakaoschalen, Zitronengras, Zimt, geröstete Zichorie, Süßholz, Pfefferminze, Ingwer, Gewürznelken, schwarzer Pfeffer, Kardamom, 0,5 % Vanillepulver"
+  },
+  {
+    "name": "Lavendel Verbenen Tee",
+    "image": "teas/2026-dm/15-lavendel-verbenen-tee.png",
+    "ingredientsRaw": "29 % Zitronenverbene, 28 % Hagebuttenschalen, 15 % Spearminze, 14 % Lavendel, Anis, 3 % Zitronenschale, 1 % Rosenblütenblätter"
+  },
+  {
+    "name": "Winterapfel Tee",
+    "image": "teas/2026-dm/16-winterapfel-tee.png",
+    "ingredientsRaw": "32 % Wildapfel, Hagebuttenschalen, Hibiskusblüten, 12 % Zimt, Zichorie geröstet, süße Brombeerblätter, Steviablätter"
+  },
+  {
+    "name": "Melisse & Zitronengras",
+    "image": "teas/2026-dm/17-melisse-und-zitronengras.png",
+    "ingredientsRaw": "35 % Zitronenmelisse, Zitronenverbene, 18 % Zitronengras, Salbei, Süßholz, Brombeerblätter, Holunderblüten, Orangenschalen"
+  },
+  {
+    "name": "Zimt & Orange",
+    "image": "teas/2026-dm/18-zimt-und-orange.png",
+    "ingredientsRaw": "Hibiskusblüten, 29 % Zimt, Apfel, süße Brombeerblätter, geröstete Zichorie, Gewürznelken, 1,5 % Orangenöl, 1 % Orangenschalen, 0,4 % Zimtblätteröl"
+  },
+  {
+    "name": "Deine Gelassenheit",
+    "image": "teas/2026-dm/19-deine-gelassenheit.png",
+    "ingredientsRaw": "Zitronengras, 20 % Apfel, 16 % Kamille, 15 % Fenchel, Rooibos, 6 % Melisse, Passionsblumenkraut, 3 % süße Brombeerblätter"
+  },
+  {
+    "name": "Hibiskusblüte & Wacholderbeere",
+    "image": "teas/2026-dm/20-hibiskusbluete-und-wacholderbeere.png",
+    "ingredientsRaw": "40 % Hibiskusblüten, 20 % Süßholz, Fenchel, Zitronengras, Zitronenschale, Ingwer, Zimt, 1 % Wacholderbeeren, Kardamom, Gewürznelken, Pfeffer"
+  },
+  {
+    "name": "Halsliebe",
+    "image": "teas/2026-dm/21-halsliebe.png",
+    "ingredientsRaw": "21 % Zitronengras, 17 % Pfefferminze, 16 % Apfel, 11 % Orangenschalen, 10 % Salbei, 10 % Spitzwegerichblätter, 5 % Zimt, Ingwer, 2,2 % Orangenöl, Gewürznelke, Eibischwurzel, Kardamom"
+  },
+  {
+    "name": "Kurkuma Chai",
+    "image": "teas/2026-dm/22-kurkuma-chai.png",
+    "ingredientsRaw": "55 % Kurkuma, Zimt, 13 % Süßholz, Ingwer, Kardamom, schwarzer Pfeffer, Wildapfel, Fenchel, Muskatnuss, Kakaoschalen, Gewürznelken"
+  },
+  {
+    "name": "Ruhige Stunde",
+    "image": "teas/2026-dm/23-ruhige-stunde.png",
+    "ingredientsRaw": "35 % Kamille, Zitronengras, Zitronenmelisse, 10 % Salbeiblätter, 10 % Orangenschalen, 7 % Süßholz, Hagebuttenschalen, Fenchel, Thymian"
+  },
+  {
+    "name": "Weißer Winterpunsch",
+    "image": "teas/2026-dm/24-weisser-winterpunsch.png",
+    "ingredientsRaw": "Wildapfel, Zimt, Hibiskusblüten, Ingwer, süße Brombeerblätter, Gewürznelken, geröstete Zichorie, Kardamom, Orangenschalen"
+  }
+]

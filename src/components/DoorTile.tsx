@@ -2,10 +2,6 @@ import type { Day } from '../types/day'
 import type { DoorStatus } from '../lib/doorStatus'
 import type { SaveStatus } from '../types/saveStatus'
 
-function teaImageSrc(day: number) {
-  return `${import.meta.env.BASE_URL}teas/${day}.png`
-}
-
 interface DoorTileProps {
   day: Day
   status: DoorStatus
@@ -28,7 +24,7 @@ export function DoorTile({ day, status, saveStatus, onOpen }: DoorTileProps) {
       onClick={() => onOpen(day.day)}
       className="relative border rounded-xl w-full aspect-square overflow-hidden"
     >
-      <img src={teaImageSrc(day.day)} alt="" className="w-full h-full object-cover scale-200" />
+      <img src={`${import.meta.env.BASE_URL}${day.image}`} alt="" className="w-full h-full object-cover scale-200" />
       <span className="top-1 right-1 absolute bg-background/80 px-1.5 py-0.5 rounded-full font-number text-muted-foreground text-xs">
         {day.day}
       </span>

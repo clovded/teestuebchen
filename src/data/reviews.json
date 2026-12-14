@@ -1,18 +1,19 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-14T11:32:44.983Z"
+    "updatedAt": "2026-12-14T14:55:31.294Z"
   },
   "days": [
     {
       "day": 1,
       "teaName": "Wintertee Pumpkin Spice¹",
+      "image": "teas/2026-dm/1-wintertee-pumpkin-spice.png",
       "ingredients": [
-        "kürbis",
-        "süßholz",
+        "18% kürbis",
+        "13% süßholz",
         "zimt",
         "karotten",
-        "ingwer",
+        "10% ingwer",
         "fenchel",
         "kardamom",
         "geröstete zichorie",
@@ -20,7 +21,7 @@
         "rote bete",
         "schwarzer pfeffer",
         "gewürznelken",
-        "orangenschalen",
+        "1% orangenschalen",
         "vanille"
       ],
       "review": {
@@ -36,13 +37,14 @@
     {
       "day": 2,
       "teaName": "Dein Bauchgefühl",
+      "image": "teas/2026-dm/2-dein-bauchgefuehl.png",
       "ingredients": [
-        "fenchel",
-        "kamille",
-        "zitronengras",
-        "ingwer",
-        "löwenzahnkraut",
-        "löwenzahnwurzel"
+        "30% fenchel",
+        "30% kamille",
+        "23% zitronengras",
+        "15% ingwer",
+        "1% löwenzahnkraut",
+        "1% löwenzahnwurzel"
       ],
       "review": {
         "taste": 3,
@@ -57,9 +59,10 @@
     {
       "day": 3,
       "teaName": "Kamille & Honigbusch",
+      "image": "teas/2026-dm/3-kamille-und-honigbusch.png",
       "ingredients": [
-        "kamille",
-        "honigbusch",
+        "30% kamille",
+        "20% honigbusch",
         "zimt",
         "pfefferminze",
         "zitronenmelisse"
@@ -77,12 +80,13 @@
     {
       "day": 4,
       "teaName": "Winter Ingwer¹",
+      "image": "teas/2026-dm/4-winter-ingwer.png",
       "ingredients": [
         "zitronengras",
-        "ingwer",
+        "21% ingwer",
         "pfefferminze",
-        "süßholz",
-        "orangenschalen",
+        "15% süßholz",
+        "4% orangenschalen",
         "schwarzer pfeffer"
       ],
       "review": {
@@ -98,9 +102,10 @@
     {
       "day": 5,
       "teaName": "Freudenbringer Tee",
+      "image": "teas/2026-dm/5-freudenbringer-tee.png",
       "ingredients": [
-        "mate",
-        "zitronengras",
+        "28% mate",
+        "22% zitronengras",
         "hagebutte",
         "apfel",
         "brennnesselblätter",
@@ -120,6 +125,7 @@
     {
       "day": 6,
       "teaName": "Roter Winterpunsch",
+      "image": "teas/2026-dm/6-roter-winterpunsch.png",
       "ingredients": [
         "wildapfel",
         "hibiskus",
@@ -143,16 +149,18 @@
     {
       "day": 7,
       "teaName": "Fenchel Anis Kümmel Tee",
+      "image": "teas/2026-dm/7-fenchel-anis-kuemmel-tee.png",
       "ingredients": [
-        "fenchelsamen",
-        "anissamen",
-        "kümmel"
+        "50% fenchelsamen",
+        "25% anissamen",
+        "25% kümmel"
       ],
       "review": null
     },
     {
       "day": 8,
       "teaName": "Weißer Tee",
+      "image": "teas/2026-dm/8-weisser-tee.png",
       "ingredients": [
         "weißer tee"
       ],
@@ -161,56 +169,60 @@
     {
       "day": 9,
       "teaName": "Lebkuchen Tee¹",
+      "image": "teas/2026-dm/9-lebkuchen-tee.png",
       "ingredients": [
-        "kakaoschalen",
-        "süßholz",
+        "42% kakaoschalen",
+        "15% süßholz",
         "ingwer",
         "anis",
-        "zimt",
-        "kardamom",
-        "gewürznelken",
-        "sternanis"
+        "10% zimt",
+        "5% kardamom",
+        "2% gewürznelken",
+        "1% sternanis"
       ],
       "review": null
     },
     {
       "day": 10,
       "teaName": "Rooibos-Vanille Tee",
+      "image": "teas/2026-dm/10-rooibos-vanille-tee.png",
       "ingredients": [
-        "rooibos",
-        "vanilleschote gemahlen"
+        "95% rooibos",
+        "5% vanilleschote gemahlen"
       ],
       "review": null
     },
     {
       "day": 11,
       "teaName": "Wintertee",
+      "image": "teas/2026-dm/11-wintertee.png",
       "ingredients": [
-        "hibiskusblüten",
-        "apfelstücke",
+        "21% hibiskusblüten",
+        "16% apfelstücke",
         "johannisbrotstücke",
-        "zimt",
+        "13% zimt",
         "fenchel süß",
-        "orangenschale",
-        "anissamen",
+        "5% orangenschale",
+        "4% anissamen",
         "süßholz",
         "rote-bete-stücke",
-        "gewürznelke",
+        "1,7% gewürznelke",
         "steviablätter",
-        "orangenöl",
-        "zimtrindenöl"
+        "0,5% orangenöl",
+        "0,1% zimtrindenöl"
       ],
       "review": null
     },
     {
       "day": 12,
       "teaName": "Bergkräuter Tee",
+      "image": "teas/2026-dm/12-bergkraeuter-tee.png",
       "ingredients": [
-        "grünhafer",
-        "melisse",
-        "pfefferminze",
-        "holunderblüten",
-        "orangenblütenblätter",
+        "27% grünhafer",
+        "18% melisse",
+        "12% pfefferminze",
+        "12% holunderblüten",
+        "7% orangenblütenblätter",
         "schafgarbe",
         "apfelminze",
         "brombeerblätter",
@@ -223,22 +235,24 @@
     {
       "day": 13,
       "teaName": "Grüner Tee Ingwer & Zitrone",
+      "image": "teas/2026-dm/13-gruener-tee-ingwer-und-zitrone.png",
       "ingredients": [
-        "grüner tee",
-        "ingwerstücke",
-        "süßholz",
+        "55% grüner tee",
+        "18% ingwerstücke",
+        "10% süßholz",
         "spearminze",
-        "zitronenschale",
+        "4% zitronenschale",
         "zitronengras",
-        "zitronenmyrte"
+        "2% zitronenmyrte"
       ],
       "review": null
     },
     {
       "day": 14,
       "teaName": "Gewürztee Kakaoschale mit Vanille",
+      "image": "teas/2026-dm/14-gewuerztee-kakaoschale-mit-vanille.png",
       "ingredients": [
-        "kakaoschalen",
+        "45% kakaoschalen",
         "zitronengras",
         "zimt",
         "geröstete zichorie",
@@ -248,32 +262,34 @@
         "gewürznelken",
         "schwarzer pfeffer",
         "kardamom",
-        "vanillepulver"
+        "0,5% vanillepulver"
       ],
       "review": null
     },
     {
       "day": 15,
       "teaName": "Lavendel Verbenen Tee",
+      "image": "teas/2026-dm/15-lavendel-verbenen-tee.png",
       "ingredients": [
-        "zitronenverbene",
-        "hagebuttenschalen",
-        "spearminze",
-        "lavendel",
+        "29% zitronenverbene",
+        "28% hagebuttenschalen",
+        "15% spearminze",
+        "14% lavendel",
         "anis",
-        "zitronenschale",
-        "rosenblütenblätter"
+        "3% zitronenschale",
+        "1% rosenblütenblätter"
       ],
       "review": null
     },
     {
       "day": 16,
       "teaName": "Winterapfel Tee",
+      "image": "teas/2026-dm/16-winterapfel-tee.png",
       "ingredients": [
-        "wildapfel",
+        "32% wildapfel",
         "hagebuttenschalen",
         "hibiskusblüten",
-        "zimt",
+        "12% zimt",
         "zichorie geröstet",
         "süße brombeerblätter",
         "steviablätter"
@@ -283,10 +299,11 @@
     {
       "day": 17,
       "teaName": "Melisse & Zitronengras",
+      "image": "teas/2026-dm/17-melisse-und-zitronengras.png",
       "ingredients": [
-        "zitronenmelisse",
+        "35% zitronenmelisse",
         "zitronenverbene",
-        "zitronengras",
+        "18% zitronengras",
         "salbei",
         "süßholz",
         "brombeerblätter",
@@ -298,46 +315,49 @@
     {
       "day": 18,
       "teaName": "Zimt & Orange",
+      "image": "teas/2026-dm/18-zimt-und-orange.png",
       "ingredients": [
         "hibiskusblüten",
-        "zimt",
+        "29% zimt",
         "apfel",
         "süße brombeerblätter",
         "geröstete zichorie",
         "gewürznelken",
-        "orangenöl",
-        "orangenschalen",
-        "zimtblätteröl"
+        "1,5% orangenöl",
+        "1% orangenschalen",
+        "0,4% zimtblätteröl"
       ],
       "review": null
     },
     {
       "day": 19,
       "teaName": "Deine Gelassenheit",
+      "image": "teas/2026-dm/19-deine-gelassenheit.png",
       "ingredients": [
         "zitronengras",
-        "apfel",
-        "kamille",
-        "fenchel",
+        "20% apfel",
+        "16% kamille",
+        "15% fenchel",
         "rooibos",
-        "melisse",
+        "6% melisse",
         "passionsblumenkraut",
-        "süße brombeerblätter"
+        "3% süße brombeerblätter"
       ],
       "review": null
     },
     {
       "day": 20,
       "teaName": "Hibiskusblüte & Wacholderbeere¹",
+      "image": "teas/2026-dm/20-hibiskusbluete-und-wacholderbeere.png",
       "ingredients": [
-        "hibiskusblüten",
-        "süßholz",
+        "40% hibiskusblüten",
+        "20% süßholz",
         "fenchel",
         "zitronengras",
         "zitronenschale",
         "ingwer",
         "zimt",
-        "wacholderbeeren",
+        "1% wacholderbeeren",
         "kardamom",
         "gewürznelken",
         "pfeffer"
@@ -347,16 +367,17 @@
     {
       "day": 21,
       "teaName": "Halsliebe",
+      "image": "teas/2026-dm/21-halsliebe.png",
       "ingredients": [
-        "zitronengras",
-        "pfefferminze",
-        "apfel",
-        "orangenschalen",
-        "salbei",
-        "spitzwegerichblätter",
-        "zimt",
+        "21% zitronengras",
+        "17% pfefferminze",
+        "16% apfel",
+        "11% orangenschalen",
+        "10% salbei",
+        "10% spitzwegerichblätter",
+        "5% zimt",
         "ingwer",
-        "orangenöl",
+        "2,2% orangenöl",
         "gewürznelke",
         "eibischwurzel",
         "kardamom"
@@ -366,10 +387,11 @@
     {
       "day": 22,
       "teaName": "Kurkuma Chai¹",
+      "image": "teas/2026-dm/22-kurkuma-chai.png",
       "ingredients": [
-        "kurkuma",
+        "55% kurkuma",
         "zimt",
-        "süßholz",
+        "13% süßholz",
         "ingwer",
         "kardamom",
         "schwarzer pfeffer",
@@ -384,13 +406,14 @@
     {
       "day": 23,
       "teaName": "Ruhige Stunde¹",
+      "image": "teas/2026-dm/23-ruhige-stunde.png",
       "ingredients": [
-        "kamille",
+        "35% kamille",
         "zitronengras",
         "zitronenmelisse",
-        "salbeiblätter",
-        "orangenschalen",
-        "süßholz",
+        "10% salbeiblätter",
+        "10% orangenschalen",
+        "7% süßholz",
         "hagebuttenschalen",
         "fenchel",
         "thymian"
@@ -400,6 +423,7 @@
     {
       "day": 24,
       "teaName": "Weißer Winterpunsch",
+      "image": "teas/2026-dm/24-weisser-winterpunsch.png",
       "ingredients": [
         "wildapfel",
         "zimt",

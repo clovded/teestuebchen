@@ -1,9 +1,11 @@
 import { writeFileSync } from 'node:fs'
-import { parseIngredients, TEAS_2026 } from './teas-2026.mjs'
+import { parseIngredients } from './parseIngredients.mjs'
+import TEAS_2026 from './teas-2026-data.json' with { type: 'json' }
 
-const days = TEAS_2026.map(({ name, ingredientsRaw }, i) => ({
+const days = TEAS_2026.map(({ name, image, ingredientsRaw }, i) => ({
   day: i + 1,
   teaName: name,
+  image,
   ingredients: parseIngredients(ingredientsRaw),
   review: null,
 }))

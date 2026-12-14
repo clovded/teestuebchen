@@ -16,8 +16,6 @@ dist-ssr
 .env
 .env.*
 
-src/data/reviews.sample.json
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
