@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-14T10:42:40.108Z"
+    "updatedAt": "2026-12-14T10:43:42.246Z"
   },
   "days": [
     {
@@ -107,7 +107,15 @@
         "zitronenverbene",
         "steviablätter"
       ],
-      "review": null
+      "review": {
+        "taste": 2,
+        "scent": 3,
+        "christmasFeeling": false,
+        "wouldBuyAgain": false,
+        "accurateName": false,
+        "comment": "war bisschen chopped; weiß nicht, was ich da geschmeckt habe, aber an mate musste ich auf jeden fall nicht denken. vielleicht ist mein gaumen auch verschmutzt von club mate. -cloud",
+        "updatedAt": "2026-12-14T10:43:41.979Z"
+      }
     },
     {
       "day": 6,
