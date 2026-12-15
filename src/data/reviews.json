@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-14T14:55:31.294Z"
+    "updatedAt": "2026-12-14T15:29:19.542Z"
   },
   "days": [
     {
@@ -206,10 +206,10 @@
         "4% anissamen",
         "süßholz",
         "rote-bete-stücke",
-        "1,7% gewürznelke",
+        "1.7% gewürznelke",
         "steviablätter",
-        "0,5% orangenöl",
-        "0,1% zimtrindenöl"
+        "0.5% orangenöl",
+        "0.1% zimtrindenöl"
       ],
       "review": null
     },
@@ -262,7 +262,8 @@
         "gewürznelken",
         "schwarzer pfeffer",
         "kardamom",
-        "0,5% vanillepulver"
+        "0",
+        "5% vanillepulver"
       ],
       "review": null
     },
@@ -323,9 +324,9 @@
         "süße brombeerblätter",
         "geröstete zichorie",
         "gewürznelken",
-        "1,5% orangenöl",
+        "1.5% orangenöl",
         "1% orangenschalen",
-        "0,4% zimtblätteröl"
+        "0.4% zimtblätteröl"
       ],
       "review": null
     },
@@ -377,7 +378,7 @@
         "10% spitzwegerichblätter",
         "5% zimt",
         "ingwer",
-        "2,2% orangenöl",
+        "2.2% orangenöl",
         "gewürznelke",
         "eibischwurzel",
         "kardamom"

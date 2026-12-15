@@ -52,7 +52,7 @@
   {
     "name": "Wintertee",
     "image": "teas/2026-dm/11-wintertee.png",
-    "ingredientsRaw": "21 % Hibiskusblüten, 16 % Apfelstücke, Johannisbrotstücke, 13 % Zimt, Fenchel süß, 5 % Orangenschale, 4 % Anissamen, Süßholz, Rote-Bete-Stücke, 1,7 % Gewürznelke, Steviablätter, 0,5 % Orangenöl, 0,1 % Zimtrindenöl"
+    "ingredientsRaw": "21 % Hibiskusblüten, 16 % Apfelstücke, Johannisbrotstücke, 13 % Zimt, Fenchel süß, 5 % Orangenschale, 4 % Anissamen, Süßholz, Rote-Bete-Stücke, 1.7 % Gewürznelke, Steviablätter, 0.5 % Orangenöl, 0.1 % Zimtrindenöl"
   },
   {
     "name": "Bergkräuter Tee",
@@ -87,7 +87,7 @@
   {
     "name": "Zimt & Orange",
     "image": "teas/2026-dm/18-zimt-und-orange.png",
-    "ingredientsRaw": "Hibiskusblüten, 29 % Zimt, Apfel, süße Brombeerblätter, geröstete Zichorie, Gewürznelken, 1,5 % Orangenöl, 1 % Orangenschalen, 0,4 % Zimtblätteröl"
+    "ingredientsRaw": "Hibiskusblüten, 29 % Zimt, Apfel, süße Brombeerblätter, geröstete Zichorie, Gewürznelken, 1.5 % Orangenöl, 1 % Orangenschalen, 0.4 % Zimtblätteröl"
   },
   {
     "name": "Deine Gelassenheit",
@@ -102,7 +102,7 @@
   {
     "name": "Halsliebe",
     "image": "teas/2026-dm/21-halsliebe.png",
-    "ingredientsRaw": "21 % Zitronengras, 17 % Pfefferminze, 16 % Apfel, 11 % Orangenschalen, 10 % Salbei, 10 % Spitzwegerichblätter, 5 % Zimt, Ingwer, 2,2 % Orangenöl, Gewürznelke, Eibischwurzel, Kardamom"
+    "ingredientsRaw": "21 % Zitronengras, 17 % Pfefferminze, 16 % Apfel, 11 % Orangenschalen, 10 % Salbei, 10 % Spitzwegerichblätter, 5 % Zimt, Ingwer, 2.2 % Orangenöl, Gewürznelke, Eibischwurzel, Kardamom"
   },
   {
     "name": "Kurkuma Chai",
