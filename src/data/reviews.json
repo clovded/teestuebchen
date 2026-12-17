@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-14T15:29:19.542Z"
+    "updatedAt": "2026-12-17T15:59:50.743Z"
   },
   "days": [
     {
@@ -164,7 +164,15 @@
       "ingredients": [
         "weißer tee"
       ],
-      "review": null
+      "review": {
+        "taste": 3,
+        "scent": 3,
+        "christmasFeeling": true,
+        "wouldBuyAgain": false,
+        "accurateName": false,
+        "comment": "war eigentlich lecker, aber nichts besonderes. Ich mochte, dass er ein bisschen spicy war. Hat lowkey nach Tee mit Pfeffer geschmeckt",
+        "updatedAt": "2026-12-17T15:59:50.145Z"
+      }
     },
     {
       "day": 9,
