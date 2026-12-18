@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-17T15:59:50.743Z"
+    "updatedAt": "2026-12-18T15:23:00.297Z"
   },
   "days": [
     {
@@ -155,7 +155,15 @@
         "25% anissamen",
         "25% kümmel"
       ],
-      "review": null
+      "review": {
+        "taste": 4,
+        "scent": 4,
+        "christmasFeeling": false,
+        "wouldBuyAgain": false,
+        "accurateName": true,
+        "comment": "Hab kurz an Pho gedacht. -cloud",
+        "updatedAt": "2026-12-18T15:23:00.004Z"
+      }
     },
     {
       "day": 8,
