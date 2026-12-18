@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-18T15:23:00.297Z"
+    "updatedAt": "2026-12-18T15:25:13.928Z"
   },
   "days": [
     {
@@ -196,7 +196,15 @@
         "2% gewürznelken",
         "1% sternanis"
       ],
-      "review": null
+      "review": {
+        "taste": 3,
+        "scent": 4,
+        "christmasFeeling": true,
+        "wouldBuyAgain": false,
+        "accurateName": true,
+        "comment": "Man liebt ihn oder man hasst ihn, wie das immer so ist mit schoko-tee. Claudia hasst ihn, Ich finde ihn ganz okay. Naja also man liebt ihn oder man hasst ihn oder man findet ihn ganz okay. Aufjedenfall weihnachtsstimmung und durch die zuvor mit kakao gefüllte tasse, noch mehr schokooooo\n",
+        "updatedAt": "2026-12-18T15:25:13.418Z"
+      }
     },
     {
       "day": 10,
