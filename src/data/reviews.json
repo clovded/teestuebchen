@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "updatedAt": "2026-12-18T15:25:13.928Z"
+    "updatedAt": "2026-12-30T09:34:23.756Z"
   },
   "days": [
     {
@@ -289,7 +289,15 @@
         "0",
         "5% vanillepulver"
       ],
-      "review": null
+      "review": {
+        "taste": 1,
+        "scent": 2,
+        "christmasFeeling": false,
+        "wouldBuyAgain": false,
+        "accurateName": true,
+        "comment": "Wir hatten ja schon mal einen Kakao Tee. Ich weiß nicht was es dieses Mal war, aber obwohl ich ihn letztes Mal noch lecker fand, fand ich den jtz ziemlich ecklig. Hab natürlich trotzdem ausgetrunken, also eklig war vlt doch bisschen zu hart ",
+        "updatedAt": "2026-12-30T09:34:22.814Z"
+      }
     },
     {
       "day": 15,
